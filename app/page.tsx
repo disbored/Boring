@@ -1,3 +1,5 @@
+import BlackBox from "@web/components/BlackBox";
+
 export default function Home() {
-    return <h1>Hello World!</h1>;
+    return <BlackBox size="large" />;
 }

@@ -1,4 +1,5 @@
 # Boring
+> Next template we use everywhere.
 
 Run the development server:
 
